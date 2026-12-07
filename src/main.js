@@ -70,7 +70,7 @@ function renderHome(container) {
         </p>
         <div class="hero-stats-inline">
           <div class="hero-stat">
-            <div class="num">09</div>
+            <div class="num">11</div>
             <div class="lbl">数学可视化模型</div>
           </div>
           <div class="hero-stat">
@@ -103,7 +103,8 @@ function renderHome(container) {
         <ul class="subject-points">
           <li><span class="idx">01</span> 行程动态推演：追及、相遇、同向而行与环形跑道</li>
           <li><span class="idx">02</span> 3D 立体切一刀：圆柱体截面规律与圆锥/正方体对比</li>
-          <li><span class="idx">03</span> 四年级全册专题：大数分级、量角器、三角形与鸡兔同笼</li>
+          <li><span class="idx">03</span> 重量与容积感知：鸡蛋/5斤/1吨/100毫升实物对照</li>
+          <li><span class="idx">04</span> 四年级全册专题：大数分级、量角器、三角形与鸡兔同笼</li>
         </ul>
       </article>
 
